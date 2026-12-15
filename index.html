@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Permuta Que Vale a Pena · Emillyn Amorim</title>
+<meta name="description" content="Cartilha de 99 páginas pra trocar o que você faz pelo que ia pagar, sem trabalhar de graça. Por Emillyn Amorim. R$57, pagamento único.">
+<meta property="og:title" content="Permuta Que Vale a Pena · Emillyn Amorim">
+<meta property="og:description" content="Cartilha de 99 páginas pra trocar o que você faz pelo que ia pagar, sem trabalhar de graça. Por Emillyn Amorim. R$57, pagamento único.">
+<meta property="og:url" content="https://emillynamorim-ass.github.io/cartilha-permuta/">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap">
+<style>
+/* Padrão Visual Emillyn v1 — mesmo molde da página do Meu Negócio em Um Lugar.
+   O produto aparece desenhado na tela: a capa da cartilha e uma página por trás. */
+:root{
+  --creme:#F3EEE6; --papel:#FBF8F3; --areia:#EFE8DE; --linha:#E4DBCF;
+  --cafe:#231A17; --espresso:#2B1F1C; --taupe:#857770;
+  --rose:#B4566A; --rose-esc:#8F3F52; --rose-suave:#F1E0E0; --blush:#E9C3BF; --rose-claro:#D98A98; --creme-capa:#F3ECE4;
+  --verde:#4A7A58; --verde-s:#E1EBDF; --mostarda:#946F1D; --mostarda-s:#F3E9CF; --azul:#3D5D8D; --azul-s:#DFE6F0; --roxo:#6B5591; --roxo-s:#E8E2EF;
+  --terracota:#A8453F; --terracota-s:#F5DFDB;
+  --serif:'Instrument Serif', 'Cormorant Garamond', Georgia, serif;
+  --sans:'Manrope', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--creme);color:var(--cafe);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--rose-esc)}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:max(20px, env(safe-area-inset-left,0px)) max(20px, env(safe-area-inset-right,0px))}
+.estreito{max-width:680px}
+section{padding-block:72px}
+.rotulo{display:block;font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--taupe);margin-bottom:14px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(44px,7.4vw,76px);line-height:.98}
+h2{font-size:clamp(34px,5vw,50px);line-height:1.02;margin-bottom:20px}
+h3{font-size:25px;line-height:1.1;margin-bottom:6px}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--rose)}
+p{margin-bottom:14px}
+.lead{font-size:18px;color:var(--cafe)}
+.sec{color:var(--taupe);font-size:14px}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--rose);color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:17px 28px;border-radius:9px;border:0;cursor:pointer;min-height:56px;transition:background .15s}
+.btn:hover{background:var(--rose-esc)}
+.btn:focus-visible{outline:3px solid var(--blush);outline-offset:3px}
+.btn .preco{font-weight:700;border-left:1px solid rgba(255,255,255,.4);padding-left:12px}
+.micro{font-size:13px;color:var(--taupe);margin-top:12px}
+
+/* topo */
+.topo{padding-block:22px;border-bottom:1px solid var(--linha)}
+.topo .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px}
+.marca{font-family:var(--serif);font-size:22px}
+.topo a{color:var(--cafe);text-decoration:none;font-weight:600}
+
+/* hero */
+.hero{padding-top:56px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.hero h1{margin-bottom:22px}
+.hero .lead{max-width:520px;margin-bottom:28px}
+
+/* a cartilha desenhada: página da tabela atrás, capa na frente */
+.cartilha{position:relative;margin:0 auto;width:min(100%,440px);aspect-ratio:210/230;container-type:inline-size}
+.folha{position:absolute;width:64%;aspect-ratio:210/297;border-radius:6px;box-shadow:0 18px 40px rgba(35,26,23,.18),0 2px 6px rgba(35,26,23,.08);overflow:hidden}
+.folha.atras{right:0;top:0;background:var(--creme);border:1px solid var(--linha);transform:rotate(4deg);padding:9% 8%}
+.folha.capa{left:0;bottom:0;background:var(--espresso);color:var(--creme-capa);transform:rotate(-3deg);padding:0 9%;display:flex;flex-direction:column;justify-content:center}
+.folha .r{font-size:2cqw;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--taupe)}
+.folha.capa .r{color:var(--blush)}
+.folha.capa b{font-family:var(--serif);font-weight:400;font-size:7.6cqw;line-height:1;margin:2.4cqw 0 2.8cqw;display:block}
+.folha.capa b em{color:var(--rose-claro);font-style:italic}
+.folha.capa p{font-size:2.8cqw;line-height:1.35;opacity:.85;margin:0}
+.folha.capa .selo-capa{margin-top:3.6cqw;border:1px solid rgba(243,236,228,.25);border-radius:8px;padding:2cqw 2.4cqw;font-family:var(--serif);font-size:3.4cqw;line-height:1.15}
+.folha.capa .selo-capa em{color:var(--rose-claro)}
+.folha.atras .t{font-family:var(--serif);font-size:4.8cqw;line-height:1.05;margin:6px 0 10px}
+.folha.atras .t em{color:var(--rose);font-style:italic}
+.mini{list-style:none;display:grid;gap:1.4cqw;font-size:2.1cqw;line-height:1.3}
+.mini li{background:var(--papel);border:1px solid var(--linha);border-radius:5px;padding:1.2cqw 1.6cqw 1.2cqw 4.4cqw;position:relative}
+.mini li::before{content:'';position:absolute;left:1.4cqw;top:1.5cqw;width:1.8cqw;height:1.8cqw;border:1px solid var(--taupe);border-radius:2px}
+
+/* plano de 30 dias, uma semana por caminho */
+.dias{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:10px}
+.dias li{background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:16px 14px;font-size:15px}
+.dias li b{display:block;font-family:var(--serif);font-weight:400;font-size:30px;line-height:1;color:var(--rose);margin-bottom:8px}
+.dias li span{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--taupe);margin-bottom:6px}
+.aviso{margin-top:22px;background:var(--papel);border:1px solid var(--linha);border-left:4px solid var(--mostarda);border-radius:14px;padding:14px 18px;font-size:15px}
+
+/* dor */
+.dor{background:var(--papel);border-block:1px solid var(--linha)}
+.lista-dor{list-style:none;display:grid;gap:12px;margin:26px 0}
+.lista-dor li{background:var(--creme);border:1px solid var(--linha);border-left:4px solid var(--mostarda);border-radius:14px;padding:14px 18px}
+.fecho{font-family:var(--serif);font-size:28px;line-height:1.15}
+
+/* história */
+.citacao{border-left:4px solid var(--rose);background:var(--papel);border-radius:0 14px 14px 0;padding:14px 18px;margin:18px 0;font-family:var(--serif);font-size:23px;line-height:1.2}
+.marcas{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 18px}
+.marcas span{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px;background:var(--areia);color:var(--taupe)}
+
+/* conteúdo */
+.dentro{background:var(--papel);border-block:1px solid var(--linha)}
+.dentro-topo{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:36px}
+.itens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.item{background:var(--creme);border:1px solid var(--linha);border-radius:14px;padding:18px 18px 16px}
+.item .tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:3px 10px;border-radius:999px;margin-bottom:12px}
+.item p{font-size:15px;color:var(--cafe);margin:0}
+.item.destaque{border-left:4px solid var(--rose)}
+.pv{background:var(--verde-s);color:var(--verde)} .pm{background:var(--mostarda-s);color:var(--mostarda)} .pr{background:var(--rose-suave);color:var(--rose-esc)}
+.pa{background:var(--azul-s);color:var(--azul)} .px{background:var(--roxo-s);color:var(--roxo)} .pt{background:var(--terracota-s);color:var(--terracota)}
+.frase-dela{margin-top:28px;text-align:center;font-family:var(--serif);font-size:clamp(24px,3.4vw,32px);line-height:1.2}
+.frase-dela em{color:var(--rose);font-style:italic}
+.frase-dela small{display:block;font-family:var(--sans);font-size:13px;color:var(--taupe);margin-top:8px}
+
+/* como funciona */
+.passos{list-style:none;counter-reset:p;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:10px}
+.passos li{counter-increment:p;border-top:1px solid var(--linha);padding-top:16px}
+.passos li::before{content:counter(p);display:block;font-family:var(--serif);font-size:44px;line-height:1;color:var(--rose);margin-bottom:8px}
+
+/* pra quem */
+.quem{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:8px}
+.caixa{background:var(--papel);border:1px solid var(--linha);border-radius:14px;padding:20px 22px}
+.caixa.sim{border-left:4px solid var(--verde)} .caixa.nao{border-left:4px solid var(--taupe)}
+.caixa ul{list-style:none;display:grid;gap:9px;margin-top:10px}
+.caixa li{padding-left:22px;position:relative;font-size:15px}
+.caixa li::before{content:'';position:absolute;left:2px;top:9px;width:8px;height:8px;border-radius:2px;background:var(--verde)}
+.caixa.nao li::before{background:var(--taupe)}
+
+/* oferta */
+.oferta{background:var(--espresso);color:var(--creme-capa)}
+.oferta .rotulo{color:var(--blush)}
+.oferta h2 em{color:var(--rose-claro)}
+.oferta .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.cartao{background:var(--papel);color:var(--cafe);border-radius:22px;padding:28px}
+.cartao ul{list-style:none;display:grid;gap:10px;margin:6px 0 22px}
+.cartao li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.cartao li i{width:16px;height:16px;border-radius:4px;background:var(--verde-s);border:1.5px solid var(--verde);flex:none;margin-top:4px;position:relative}
+.cartao li i::after{content:'';position:absolute;left:4px;top:1px;width:4px;height:8px;border:solid var(--verde);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.valor{display:flex;align-items:baseline;gap:10px;margin-bottom:4px}
+.valor b{font-family:var(--serif);font-weight:400;font-size:64px;line-height:1}
+.valor span{color:var(--taupe);font-size:14px}
+.cartao .btn{width:100%;margin-top:16px}
+.sub-h1{font-family:var(--serif);font-style:italic;font-size:26px;line-height:1.25;color:var(--rose);margin:-6px 0 18px;max-width:520px}
+.btn-lucra{flex-direction:column;gap:3px;padding:14px 28px;line-height:1.2;text-align:center}
+.btn-lucra span{font-size:18px}.btn-lucra s{opacity:.7;font-weight:500}.btn-lucra b{font-size:22px}
+.btn-lucra small{font-size:12.5px;font-weight:500;opacity:.9}
+.btn-lucra span,.btn-lucra small{white-space:normal;max-width:100%}
+.garantia{display:flex;gap:12px;align-items:flex-start;margin-top:18px;padding-top:16px;border-top:1px solid var(--linha);font-size:14px;color:var(--taupe)}
+.garantia b{color:var(--cafe)}
+.selo{flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--verde);color:var(--verde);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+
+/* perguntas */
+.faq details{border-bottom:1px solid var(--linha);padding:16px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-family:var(--serif);font-size:28px;line-height:.8;color:var(--rose)}
+.faq details[open] summary::after{content:'–'}
+.faq details p{margin:10px 0 0;color:var(--cafe)}
+.faq summary:focus-visible{outline:2px solid var(--blush);outline-offset:4px}
+
+/* final */
+.final{text-align:center}
+.final h2{max-width:720px;margin-inline:auto}
+.rodape{border-top:1px solid var(--linha);padding-block:28px 110px;font-size:13px;color:var(--taupe)}
+.rodape .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* botão fixo no celular */
+.fixo{display:none}
+
+@media (max-width:860px){
+  section{padding-block:56px}
+  .hero{padding-top:36px}
+  .hero .wrap,.dentro-topo,.oferta .wrap,.quem{grid-template-columns:1fr;gap:28px}
+  .itens,.passos,.dias{grid-template-columns:1fr}
+  .dias li{display:grid;grid-template-columns:44px 1fr;column-gap:10px;align-items:start}
+  .dias li b{grid-row:span 2;margin:0}
+  .btn{width:100%}
+  .cartilha{width:min(86%,360px)}
+  .fixo{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;gap:12px;align-items:center;justify-content:space-between;
+    background:var(--papel);border-top:1px solid var(--linha);
+    padding:10px max(16px, env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px, env(safe-area-inset-left,0px));
+    transform:translateY(110%);transition:transform .2s}
+  .fixo.on{transform:none}
+  .fixo .nome{font-size:13px;line-height:1.3}
+  .fixo .nome b{display:block;font-family:var(--serif);font-weight:400;font-size:22px}
+  .fixo .btn{width:auto;min-height:48px;padding:12px 20px;font-size:15px}
+}
+.por-dentro .paginas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}.por-dentro figure{margin:0}.por-dentro img{width:100%;display:block;border-radius:10px;border:1px solid var(--linha);box-shadow:0 8px 24px rgba(42,30,26,.12)}.por-dentro figcaption{font-size:14px;color:var(--cafe);margin-top:10px;line-height:1.35}@media (max-width:820px){.por-dentro .paginas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lucra{margin-top:26px;border:1.5px dashed var(--rose-claro);border-radius:18px;padding:20px 22px;background:rgba(255,255,255,.04)}
+.lucra-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--rose-claro);color:var(--espresso);padding:4px 12px;border-radius:999px}
+.lucra-tit{font-family:var(--serif);font-size:34px;line-height:1.1;margin:12px 0 6px}
+.lucra-tit b{font-weight:400;color:var(--rose-claro);font-size:48px}
+.lucra-txt{margin:0;font-size:16px;opacity:.9}
+.cupom{letter-spacing:.08em;background:var(--rose-claro);color:var(--espresso);padding:1px 8px;border-radius:6px}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0 16px}
+.tres div{border:1px solid var(--linha);border-radius:12px;padding:10px;text-align:center;background:var(--creme)}
+.tres b{display:block;font-family:var(--serif);font-weight:400;font-size:26px;margin-top:6px}
+.pill{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:999px}
+.pill.pv{background:var(--verde-s);color:var(--verde)}
+.pill.pa{background:#DFE6F0;color:#3D5D8D}
+.pill.px{background:#F3E9CF;color:#946F1D}
+.valor-lucra{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--espresso);color:var(--creme-capa);border-radius:12px;padding:10px 16px;margin-top:10px;font-size:14px}
+.valor-lucra > b{font-family:var(--serif);font-weight:400;font-size:36px;color:var(--rose-claro)}
+
+.itens{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1000px){.itens{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.itens{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="wrap">
+    <span class="marca">Emillyn Amorim</span>
+    <a href="#oferta">R$57 · garantir a minha</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="rotulo">Cartilha prática · permuta</span>
+      <h1>Permuta que <em>vale a pena</em></h1>
+      <p class="sub-h1">Troque o que você já faz pelo que você ia pagar. Sem trabalhar de graça.</p>
+      <p class="lead">Permuta é o jeito mais rápido de começar: você não precisa de mídia kit nem de muito seguidor. Mas troca mal feita vira trabalho de graça. Essa cartilha te mostra com quem trocar, como pedir, como combinar e como postar.</p>
+      <a class="btn" data-checkout href="https://pay.kiwify.com.br/IeC4lM3">Quero a minha cartilha <span class="preco">R$57</span></a>
+      <p class="micro">Pagamento único · Pix, cartão ou boleto · acesso na hora pelo e-mail</p>
+    </div>
+    <figure class="cartilha" aria-label="A cartilha Permuta Que Vale a Pena: a capa escura na frente e, por trás, o caminho passo a passo">
+      <div class="folha atras" aria-hidden="true">
+        <span class="r">O caminho</span>
+        <div class="t">Passo a <em>passo</em></div>
+        <ul class="mini"><li>Escolher com quem trocar</li><li>Pedir sem vergonha</li><li>Combinar por escrito</li><li>Postar do seu jeito</li><li>Mandar o resultado</li><li>Virar publi paga</li></ul>
+      </div>
+      <div class="folha capa" aria-hidden="true">
+        <span class="r">Cartilha prática · Emillyn Amorim</span>
+        <b>Permuta que <em>vale a pena</em></b>
+        <p>Troque o que você já faz pelo que você ia pagar. Sem trabalhar de graça.</p>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="dor">
+  <div class="wrap estreito">
+    <span class="rotulo">Repara se isso acontece com você</span>
+    <h2>Você já recebeu proposta de permuta e <em>não soube</em> o que fazer?</h2>
+    <ul class="lista-dor"><li>Uma loja te mandou um produto e pediu 3 stories, 1 reels e 1 post. Por um batom.</li><li>Você queria trocar com aquela parceira da sua cidade, mas travou na hora de mandar mensagem.</li><li>Combinou tudo no áudio, a outra parte sumiu e você ficou sem ter o que cobrar.</li><li>Você posta, mas não sabe se aquilo te trouxe alguma coisa além do produto.</li></ul>
+    <p class="fecho">Permuta boa é troca justa. E isso dá pra aprender.</p>
+  </div>
+</section>
+
+<section class="historia">
+  <div class="wrap estreito">
+    <span class="rotulo">Quem escreveu</span>
+    <h2>Mais de 200 marcas, e o meu foco <em>nunca foi publi</em></h2>
+    <p>Eu sou a Emillyn, mãe do Pierre e do Peter e mentora de Instagram. O meu trabalho é outro, e mesmo assim as marcas vieram.</p>
+    <p>Entre elas:</p>
+    <div class="marcas"><span>Dove</span><span>Shopee</span><span>L'Oréal Paris</span></div>
+    <p class="citacao">Isso não veio de ter milhões de seguidores. Veio da naturalidade nas minhas indicações.</p>
+    <p>A <b>Permuta Que Vale a Pena</b> é esse caminho colocado no papel, com tudo pronto pra você copiar e adaptar.</p>
+  </div>
+</section>
+
+<section class="dentro" id="dentro">
+  <div class="wrap">
+    <div class="dentro-topo">
+      <div>
+        <span class="rotulo">O que vem dentro</span>
+        <h2>Da primeira troca <em>à publi paga</em></h2>
+      </div>
+      <p class="lead">99 páginas, a maior parte pronta pra copiar, adaptar e mandar. Você só troca o que está entre [colchetes] pelo seu.</p>
+    </div>
+    <div class="itens">
+<div class='item'><span class='tag pv'>Entender</span><h3>O que vale a sua entrega</h3><p>Os 5 mitos que fazem você aceitar troca ruim, o que dá pra trocar com o quê e um teste pra saber se aquela permuta vale a pena.</p></div>
+<div class='item'><span class='tag pv'>Com quem trocar</span><h3>10 nichos com exemplos</h3><p>Confeitaria, estética, unhas, cabelo, moda, mães, fitness, alimentação, fotografia e serviços digitais. E a sua lista de 20 parceiras.</p></div>
+<div class='item'><span class='tag pm'>Combinar</span><h3>Tudo por escrito</h3><p>Como pedir, o que o combinado tem que ter, collab entre perfis, permuta mista e o que fazer quando a outra parte não cumpre.</p></div>
+<div class='item'><span class='tag pr'>Banco pronto</span><h3>16 mensagens pra copiar</h3><p>Do primeiro pedido ao "já estão perguntando", passando por remarcar, recusar sem fechar a porta e propor a segunda permuta.</p></div>
+<div class='item'><span class='tag pr'>Banco pronto</span><h3>8 sequências de stories e 5 reels</h3><p>Story por story, com o desenho de como fica na tela, 3 versões prontas e 5 ganchos pra testar em cada reels.</p></div>
+<div class='item'><span class='tag pa'>Depois</span><h3>Da permuta à publi paga</h3><p>Como postar sem parecer anúncio, o relatório que faz a marca voltar e a escada pra transformar permuta em dinheiro.</p></div>
+<div class='item'><span class='tag px'>Kit</span><h3>Kit de ferramentas</h3><p>Combinado por escrito, controle de permutas, checklist antes de postar, legendas, calendário e um prompt pra adaptar com IA.</p></div>
+<div class='item'><span class='tag pt'>Plano</span><h3>Seus próximos 30 dias</h3><p>Um plano pra sair da leitura e fechar a primeira troca ainda esse mês.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="por-dentro">
+  <div class="wrap">
+    <span class="rotulo">Por dentro</span>
+    <h2>É assim que as páginas <em>são</em></h2>
+    <p class="lead" style="max-width:640px">Mensagem pronta com os seus colchetes, exemplos de nichos diferentes e o desenho de como fica na tela. Você abre, acha a sua situação e faz.</p>
+    <div class="paginas"><figure><img src='img/pag-9.jpg' alt='Página da cartilha: O que dá pra trocar com o quê' loading='lazy'><figcaption>O que dá pra trocar com o quê</figcaption></figure><figure><img src='img/pag-35.jpg' alt='Página da cartilha: Mensagens prontas, com 3 exemplos cada' loading='lazy'><figcaption>Mensagens prontas, com 3 exemplos cada</figcaption></figure><figure><img src='img/pag-52.jpg' alt='Página da cartilha: Como o story fica na tela' loading='lazy'><figcaption>Como o story fica na tela</figcaption></figure><figure><img src='img/pag-91.jpg' alt='Página da cartilha: O combinado por escrito, pronto' loading='lazy'><figcaption>O combinado por escrito, pronto</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="semana">
+  <div class="wrap">
+    <span class="rotulo">O passo a passo</span>
+    <h2>Seus próximos <em>30 dias</em></h2>
+    <p class="lead" style="max-width:640px">A cartilha termina num plano pra você marcar. Não precisa ser no dia exato, é no seu ritmo:</p>
+    <ol class="dias"><li><b>1</b><span>Semana 1</span>Escolher algo que você ia pagar esse mês e montar a sua lista de parceiras</li><li><b>2</b><span>Semana 2</span>Mandar a mensagem e fechar tudo por escrito</li><li><b>3</b><span>Semana 3</span>Postar do jeito combinado, com as sequências prontas</li><li><b>4</b><span>Semana 4</span>Mandar o resultado e propor a próxima troca</li></ol>
+    <p class="aviso">A cartilha te dá o caminho e as ferramentas. Ela não promete um valor: o resultado depende do seu perfil, do seu nicho e de você fazer cada passo.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="rotulo">Como funciona</span>
+    <h2>Em três passos você já <em>começa</em></h2>
+    <ol class="passos">
+      <li><h3>Garante a sua</h3><p>Paga uma vez, por Pix, cartão ou boleto. O acesso chega no seu e-mail logo depois.</p></li>
+      <li><h3>Copia e adapta</h3><p>Acha a mensagem da sua situação e troca pelo seu. Dá pra ler no celular ou imprimir.</p></li>
+      <li><h3>Segue os 30 dias</h3><p>Marcando no checklist. É ali que você sai da leitura e começa a fazer.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="quem">
+      <div class="caixa sim"><span class="rotulo" style="margin:0">É pra você se</span><ul><li>Você nunca fez permuta e quer começar do jeito certo.</li><li>Você já faz permuta, mas sente que dá mais do que recebe.</li><li>Você tem um negócio local e quer trocar com outras parceiras da sua cidade.</li><li>Você quer chegar na publi paga e precisa de portfólio.</li></ul></div>
+      <div class="caixa nao"><span class="rotulo" style="margin:0">Não é pra você se</span><ul><li>Você já fecha permuta toda semana, com combinado por escrito e relatório.</li><li>Você quer receber em dinheiro desde o primeiro dia. Aí a cartilha certa é a Minha Primeira Publi Paga.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="oferta" id="oferta">
+  <div class="wrap">
+    <div>
+      <span class="rotulo">A cartilha</span>
+      <h2>Permuta que <em>vale a pena</em></h2>
+      <p>Tudo o que você precisa pra começar, numa cartilha só, pra consultar sempre que precisar.</p>
+    </div>
+    <div class="cartao">
+      <span class="rotulo">Permuta Que Vale a Pena</span>
+      <ul><li><i></i>99 páginas, a maior parte pronta pra copiar</li><li><i></i>16 mensagens, 8 sequências de stories e 5 roteiros de reels</li><li><i></i>Exemplos pra 10 nichos diferentes</li><li><i></i>Combinado por escrito, controle de permutas e checklist</li><li><i></i>Plano de 30 dias</li></ul>
+      <div class="valor"><b>R$57</b><span>pagamento único</span></div>
+      <p class="sec" style="margin:8px 0 0">Pix, cartão ou boleto · até 12x no cartão</p>
+      <a class="btn" data-checkout href="https://pay.kiwify.com.br/IeC4lM3">Quero a minha cartilha</a>
+      <div class="garantia"><span class="selo">7</span><p style="margin:0"><b>Garantia de 7 dias.</b> Se não fizer sentido pra você, é só pedir o reembolso pela própria Kiwify e receber o valor de volta.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap estreito">
+    <span class="rotulo">Perguntas</span>
+    <h2>Antes de você <em>garantir</em></h2>
+<details><summary>P</summary><p>r</p></details>
+<details><summary>Serve pro meu nicho?</summary><p>Serve pra quem tem um perfil e indica coisas: maquiadora, confeiteira, loja, mãe, criadora de conteúdo e por aí vai. A cartilha traz exemplos de nichos diferentes e mostra como adaptar pro seu.</p></details>
+<details><summary>Como eu recebo?</summary><p>Assim que o pagamento é aprovado, a Kiwify manda o acesso pro seu e-mail. A cartilha está lá, em PDF, pra baixar.</p></details>
+<details><summary>É curso em vídeo?</summary><p>Não. É uma cartilha pra ler, copiar e colocar em prática no seu tempo. Dá pra ler no celular ou imprimir.</p></details>
+<details><summary>Quanto eu vou ganhar?</summary><p>Não tem como prometer um valor. O resultado depende do seu perfil, do seu nicho e de você colocar cada passo em prática. A cartilha te dá o caminho e as ferramentas.</p></details>
+<details><summary>E se eu quiser ajuda pra fazer?</summary><p>Na Consultoria de Monetização eu faço isso com você, do preço às primeiras negociações. É só mandar CONSULTORIA no direct da @emillyn.amorim.</p></details>
+  </div>
+</section>
+
+<section class="final" style="padding-top:24px">
+  <div class="wrap">
+    <h2>Você já tem moeda de troca. <em>Agora é usar.</em></h2>
+    <p class="lead" style="max-width:560px;margin:0 auto 26px">Troque o que você já faz pelo que você ia pagar. Sem trabalhar de graça.</p>
+    <a class="btn" data-checkout href="https://pay.kiwify.com.br/IeC4lM3">Quero a minha cartilha <span class="preco">R$57</span></a>
+  </div>
+</section>
+
+<footer class="rodape">
+  <div class="wrap">
+    <span>Emillyn Amorim · Permuta Que Vale a Pena</span>
+    <span>@emillyn.amorim</span>
+  </div>
+</footer>
+
+<div class="fixo" id="fixo" aria-hidden="true">
+  <div class="nome">Permuta Que Vale a Pena<b>R$57</b></div>
+  <a class="btn" data-checkout href="https://pay.kiwify.com.br/IeC4lM3" tabindex="-1">Quero a minha</a>
+</div>
+
+<script>
+var CHECKOUT_KIWIFY = 'https://pay.kiwify.com.br/IeC4lM3';
+(function(){
+  var params = location.search.replace(/^\?/, '');
+  if (CHECKOUT_KIWIFY && params) {
+    var url = CHECKOUT_KIWIFY + (CHECKOUT_KIWIFY.indexOf('?') > -1 ? '&' : '?') + params;
+    document.querySelectorAll('[data-checkout]').forEach(function(a){ a.href = url; });
+  }
+  var fixo = document.getElementById('fixo'), hero = document.querySelector('.hero'), oferta = document.getElementById('oferta');
+  if ('IntersectionObserver' in window && fixo) {
+    var heroVisivel = true, ofertaVisivel = false;
+    var atualiza = function(){ fixo.classList.toggle('on', !heroVisivel && !ofertaVisivel); };
+    new IntersectionObserver(function(e){ heroVisivel = e[0].isIntersecting; atualiza(); }).observe(hero);
+    new IntersectionObserver(function(e){ ofertaVisivel = e[0].isIntersecting; atualiza(); }).observe(oferta);
+  }
+})();
+</script>
+</body>
+</html>
